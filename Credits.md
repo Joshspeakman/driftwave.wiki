@@ -3,6 +3,8 @@ Driftwave is inspired by **[Shortwave](https://gitlab.gnome.org/World/Shortwave)
 Driftwave is a separate app written from scratch. It contains none of Shortwave's code, artwork or other assets, and it isn't affiliated with or endorsed by the Shortwave or GNOME projects.
 
 - Station directory: [radio-browser.info](https://www.radio-browser.info), run by its community
+- Theme photographs: from Wikimedia Commons by Basile Morin, yagi-s, Yuliya, ChSt and Janusz Sobolewski, under free licences
+- Background search: powered by GIPHY
 - Theme fonts: Orbitron, Press Start 2P, Share Tech Mono, Shrikhand, Space Mono and VT323, all under the SIL Open Font License
 - Built with .NET and the Windows App SDK (MIT License)
 
