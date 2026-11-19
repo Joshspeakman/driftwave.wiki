@@ -6,6 +6,6 @@ Driftwave is a separate app written from scratch. It contains none of Shortwave'
 - Theme photographs: from Wikimedia Commons by Basile Morin, yagi-s, Yuliya, ChSt and Janusz Sobolewski, under free licences
 - Background search: powered by GIPHY
 - Theme fonts: Orbitron, Press Start 2P, Share Tech Mono, Shrikhand, Space Mono and VT323, all under the SIL Open Font License
-- Built with .NET and the Windows App SDK (MIT License)
+- Built with Rust, and made with [Slint](https://slint.dev)
 
 The full list is in [THIRD-PARTY-NOTICES.md](https://github.com/Joshspeakman/driftwave/blob/main/THIRD-PARTY-NOTICES.md).

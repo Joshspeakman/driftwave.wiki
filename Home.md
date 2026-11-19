@@ -1,27 +1,14 @@
-<img src="https://raw.githubusercontent.com/Joshspeakman/driftwave/main/brand/logo-wordmark-light.png" alt="Driftwave" height="80">
+## Driftwave is being rebuilt
 
-**Driftwave is internet radio for Windows.** Find a station among tens of thousands, hear what's on, and keep the songs you like, each saved as its own file.
+Driftwave is being rewritten from the ground up as **one app, in Rust**, for Windows, macOS and Linux. The earlier Windows app has been retired, its downloads have been removed, and this guide described it, so its pages are gone too.
 
-![Driftwave playing a station](https://raw.githubusercontent.com/Joshspeakman/driftwave/main/images/playing-dark.png)
+The new Driftwave has one window with two looks:
 
-## Start here
+- **Full:** your library, Discover, Search, the player with the songs it has played, and themes.
+- **Classic:** a compact player in the spirit of the late-90s classics, with a visualizer slot.
 
-1. [Install](Install) Driftwave. It takes a minute and needs no admin rights.
-2. [Getting Started](Getting-Started) walks through finding a station, adding it to your library and playing it.
-3. The rest of this guide covers each part in turn:
-   - [Your Library](Your-Library) and [Listening](Listening);
-   - [Recording](Recording) songs;
-   - [Themes](Themes): 26 of them, plus your own GIF background;
-   - [Keyboard Shortcuts](Keyboard-Shortcuts);
-   - [Updates](Updates).
+You swap between them while the music carries on.
 
-Something not working? See [Troubleshooting](Troubleshooting), or [open an issue](https://github.com/Joshspeakman/driftwave/issues).
+The user guide will return with the first release, on the [Releases](https://github.com/Joshspeakman/driftwave/releases) page.
 
-## Releases
-
-| Channel | What it is |
-|---|---|
-| **Driftwave** (Beta 1) | The main release. Beta builds are marked *Pre-release* until 1.0 is final |
-| **Driftwave Nightly** | Builds of the latest changes, often several a week. They install separately, so you can run both |
-
-Driftwave is inspired by GNOME's [Shortwave](https://gitlab.gnome.org/World/Shortwave); see [Credits](Credits).
+See [[Credits]] for the people and projects Driftwave thanks.
